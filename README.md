@@ -92,23 +92,15 @@ Smart-Home-Security/
 │   └── SmartSecurity.ino
 │
 ├── Hardware/
-│   ├── pin_configuration.md
-│   └── wiring_diagram.png
+│   └── pin_configuration.md
 │
 ├── IoT-Monitoring/
 │   ├── blynk_configuration.md
 │   └── mqtt_configuration.md
 │
-├── Images/
-│   └── README.md
-│
-├── Documentation/
-│   └── README.md
-│
 ├── README.md
 └── .gitignore
 ```
-
 ## 🛠️ Software and Tools
 
 - Arduino IDE
